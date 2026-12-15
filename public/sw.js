@@ -1,5 +1,5 @@
 // Service Worker for StudyTracker Pro
-const CACHE_NAME = 'studytracker-admin-v8';
+const CACHE_NAME = 'studytracker-admin-v9';
 const ASSETS_TO_CACHE = [
     '/',
     '/index.html',

@@ -1,7 +1,7 @@
 {
-  "short_name": "StudyTracker",
-  "name": "StudyTracker Pro",
-  "description": "Organize your studies easily with StudyTracker Pro.",
+  "short_name": "Aura Edu Admin",
+  "name": "Aura Edu - Admin Portal",
+  "description": "Admin portal for Aura Edu.",
   "icons": [
     {
       "src": "/icon.png",

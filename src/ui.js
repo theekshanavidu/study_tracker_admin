@@ -465,10 +465,10 @@ export async function renderHeader(user, navigate, logout) {
                 </svg>
             </button>
 
-            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shadow-lg shadow-indigo-500/20 bg-white shrink-0">
-                <img src="/icon.png" alt="StudyTracker Logo" class="w-full h-full object-contain p-1">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl overflow-hidden shadow-lg shadow-indigo-500/20 bg-[#06060b] shrink-0">
+                <img src="/icon.png" alt="Aura Edu Logo" class="w-full h-full object-cover">
             </div>
-            <span class="text-lg sm:text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-[var(--text-primary)] to-[var(--text-secondary)] hidden xs:block">StudyTracker</span>
+            <span class="text-lg sm:text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-[var(--text-primary)] to-[var(--text-secondary)] hidden xs:block">Aura Edu</span>
             <span class="px-2 py-0.5 text-[10px] font-extrabold uppercase tracking-wider bg-amber-500/20 text-amber-300 border border-amber-500/40 rounded-md hidden sm:inline-block">ADMIN</span>
         </div>
 
@@ -799,8 +799,8 @@ export function renderLogin(navigate) {
                         <!-- Brand Header -->
                         <div class="flex items-center justify-between mb-5">
                             <div class="flex items-center gap-3">
-                                <div class="w-12 h-12 rounded-2xl bg-white p-1.5 shadow-md shadow-indigo-500/20 flex-shrink-0">
-                                    <img src="/icon.png" alt="StudyTracker Logo" class="w-full h-full object-contain">
+                                <div class="w-12 h-12 rounded-2xl bg-[#06060b] overflow-hidden shadow-md shadow-indigo-500/20 flex-shrink-0">
+                                    <img src="/icon.png" alt="Aura Edu Logo" class="w-full h-full object-cover">
                                 </div>
                                 <div>
                                     <h1 class="text-xl font-bold font-display text-white">Welcome Back! 👋</h1>
@@ -833,7 +833,7 @@ export function renderLogin(navigate) {
                                     <span class="text-[10px] text-slate-500">Student Account</span>
                                 </label>
                                 <div class="modern-auth-input-box">
-                                    <input type="email" name="email" placeholder="student@studytracker.lk" class="modern-auth-input" required autocomplete="email">
+                                    <input type="email" name="email" placeholder="student@auraedu.lk" class="modern-auth-input" required autocomplete="email">
                                     <svg class="auth-input-icon w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-9 9m4.5-1.206a8.959 8.959 0 01-4.5 1.207"/>
                                     </svg>
@@ -871,7 +871,7 @@ export function renderLogin(navigate) {
 
                             <!-- Submit Button -->
                             <button type="submit" class="w-full btn-auth-gradient py-3.5 rounded-xl font-bold text-white shadow-xl flex items-center justify-center gap-2 text-sm tracking-wide mt-2">
-                                <span>Sign In to StudyTracker</span>
+                                <span>Sign In to Aura Edu</span>
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                             </button>
                         </form>
@@ -1048,8 +1048,8 @@ export function renderRegister(navigate) {
                         <!-- Brand Header -->
                         <div class="flex items-center justify-between mb-4">
                             <div class="flex items-center gap-3">
-                                <div class="w-11 h-11 rounded-2xl bg-white p-1 shadow-md shadow-indigo-500/20 flex-shrink-0">
-                                    <img src="/icon.png" alt="StudyTracker Logo" class="w-full h-full object-contain">
+                                <div class="w-11 h-11 rounded-2xl bg-[#06060b] overflow-hidden shadow-md shadow-indigo-500/20 flex-shrink-0">
+                                    <img src="/icon.png" alt="Aura Edu Logo" class="w-full h-full object-cover">
                                 </div>
                                 <div>
                                     <h2 class="text-lg md:text-xl font-bold font-display text-white">Create Account 🚀</h2>
@@ -1115,7 +1115,7 @@ export function renderRegister(navigate) {
                             <div class="space-y-1 text-left">
                                 <label class="text-[11px] font-semibold text-slate-300 block">Email Address</label>
                                 <div class="modern-auth-input-box">
-                                    <input name="email" type="email" placeholder="student@studytracker.lk" class="modern-auth-input !pl-9 text-xs" required autocomplete="email">
+                                    <input name="email" type="email" placeholder="student@auraedu.lk" class="modern-auth-input !pl-9 text-xs" required autocomplete="email">
                                     <svg class="auth-input-icon !left-3 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                                 </div>
                             </div>
@@ -1430,8 +1430,8 @@ export function renderResetPassword(navigate) {
         <!-- Brand Header -->
         <div class="flex items-center justify-between mb-5">
           <div class="flex items-center gap-3">
-            <div class="w-12 h-12 rounded-2xl bg-white p-1.5 shadow-md shadow-indigo-500/20 flex-shrink-0">
-              <img src="/icon.png" alt="StudyTracker Logo" class="w-full h-full object-contain">
+            <div class="w-12 h-12 rounded-2xl bg-[#06060b] overflow-hidden shadow-md shadow-indigo-500/20 flex-shrink-0">
+              <img src="/icon.png" alt="Aura Edu Logo" class="w-full h-full object-cover">
             </div>
             <div>
               <h1 class="text-xl font-bold font-display text-white">Reset Password 🔑</h1>
@@ -3012,7 +3012,7 @@ export async function renderAdmin(user) {
                           </p>
                           <p class="text-[0.65rem] text-[var(--text-secondary)] opacity-70 mt-1">${new Date(msg.createdAt).toLocaleString()}</p>
                       </div>
-                      <a href="https://wa.me/${waNumber}?text=${encodeURIComponent('Hello! Replying to your message on StudyTracker Pro: ')}" target="_blank" class="bg-[#25D366]/20 text-[#25D366] px-3 py-1.5 rounded-lg text-xs font-bold hover:bg-[#25D366] hover:text-white transition-all flex items-center gap-1.5 shadow-sm">
+                      <a href="https://wa.me/${waNumber}?text=${encodeURIComponent('Hello! Replying to your message on Aura Edu: ')}" target="_blank" class="bg-[#25D366]/20 text-[#25D366] px-3 py-1.5 rounded-lg text-xs font-bold hover:bg-[#25D366] hover:text-white transition-all flex items-center gap-1.5 shadow-sm">
                           <span>WhatsApp</span>
                           <span>${msg.whatsapp}</span>
                       </a>
@@ -4552,10 +4552,10 @@ export function updateMobileNav(currentPath) {
         <!-- Drawer Header (App Brand & Close Button) -->
         <div class="p-4 border-b border-[var(--glass-border)] bg-[var(--bg-root)] flex items-center justify-between gap-3 shrink-0">
             <div class="flex items-center gap-2.5 cursor-pointer" onclick="window.closeMobileDrawer(); navigateTo('/home')">
-                <div class="w-8 h-8 rounded-xl overflow-hidden shadow-md shadow-indigo-500/20 bg-white shrink-0">
-                    <img src="/icon.png" alt="StudyTracker Logo" class="w-full h-full object-contain p-0.5">
+                <div class="w-8 h-8 rounded-xl overflow-hidden shadow-md shadow-indigo-500/20 bg-[#06060b] shrink-0">
+                    <img src="/icon.png" alt="Aura Edu Logo" class="w-full h-full object-cover">
                 </div>
-                <span class="text-base font-bold bg-clip-text text-transparent bg-gradient-to-r from-[var(--text-primary)] to-[var(--text-secondary)]">StudyTracker</span>
+                <span class="text-base font-bold bg-clip-text text-transparent bg-gradient-to-r from-[var(--text-primary)] to-[var(--text-secondary)]">Aura Edu</span>
             </div>
             <button id="close-mobile-drawer-btn" class="p-2 rounded-xl text-[var(--text-secondary)] hover:text-[var(--text-primary)] hover:bg-[var(--glass-border)] cursor-pointer" title="Close">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -4864,8 +4864,8 @@ export function renderContact(navigate, user) {
                 ` : ''}
                 <div class="text-center mb-6 mt-4">
                     <div class="flex justify-center mb-4">
-                        <div class="w-16 h-16 rounded-2xl shadow-xl shadow-indigo-500/20 overflow-hidden bg-white">
-                            <img src="/icon.png" alt="StudyTracker Logo" class="w-full h-full object-contain p-1">
+                        <div class="w-16 h-16 rounded-2xl shadow-xl shadow-indigo-500/20 overflow-hidden bg-[#06060b]">
+                            <img src="/icon.png" alt="Aura Edu Logo" class="w-full h-full object-cover">
                         </div>
                     </div>
                     <h2 class="text-2xl font-bold text-[var(--text-primary)]">Contact Us</h2>
@@ -7906,7 +7906,7 @@ export async function renderCommunityChat(user, navigateTo) {
               </div>
               <div>
                   <h3 class="text-lg font-bold text-[var(--text-primary)]">Community Lounge Rules</h3>
-                  <p class="text-xs text-[var(--text-secondary)]">StudyTracker Pro Discussion Guidelines</p>
+                  <p class="text-xs text-[var(--text-secondary)]">Aura Edu Discussion Guidelines</p>
               </div>
           </div>
           <div class="space-y-3 text-sm text-[var(--text-secondary)] bg-[var(--bg-root)] p-4 rounded-xl border border-[var(--glass-border)] leading-relaxed">
@@ -8923,7 +8923,7 @@ export async function renderCommunityChat(user, navigateTo) {
   };
 
   // Download Chat Image Helper (Direct device save)
-  window.downloadChatImage = async (imageUrl, filename = 'StudyTracker_Chat_Image.jpg') => {
+  window.downloadChatImage = async (imageUrl, filename = 'AuraEdu_Chat_Image.jpg') => {
     try {
       const res = await fetch(imageUrl);
       const blob = await res.blob();
@@ -9034,7 +9034,7 @@ export async function renderCommunityChat(user, navigateTo) {
     };
 
     lightbox.querySelector('#lightbox-download-btn').onclick = () => {
-      const fileName = `StudyTracker_Chat_${Date.now()}.jpg`;
+      const fileName = `AuraEdu_Chat_${Date.now()}.jpg`;
       window.downloadChatImage(imageUrl, fileName);
     };
 
